@@ -54,7 +54,7 @@
     },
     "require-dev": {
         "flarum/phpstan": "^2.0.0",
-        "fof/pages": "^2.0@beta"
+        "fof/pages": "^2.1.0"
     },
     "scripts": {
         "analyse:phpstan": "phpstan analyse",
